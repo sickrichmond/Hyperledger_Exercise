@@ -1,0 +1,24 @@
+# Build artifacts
+**/build/
+**/target/
+**/.gradle/
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Hyperledger Fabric network files (se presenti)
+**/wallet/
+**/connection-*.json
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.temp
